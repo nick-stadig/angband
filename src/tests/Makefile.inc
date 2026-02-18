@@ -564,8 +564,12 @@ depgen:
  ../h-basic.h ../z-dice.h ../z-rand.h ../z-expression.h
 ./z-expression/expression.o: z-expression/expression.c unit-test.h unit-test-types.h \
  ../z-util.h ../h-basic.h ../z-expression.h
+./z-bitflag/bitflag.o: z-bitflag/bitflag.c unit-test.h unit-test-types.h \
+ ../z-util.h ../h-basic.h ../z-bitflag.h ../z-form.h ../z-virt.h
 ./z-quark/quark.o: z-quark/quark.c unit-test.h unit-test-types.h ../z-util.h \
  ../h-basic.h ../z-quark.h
+./z-rand/rand.o: z-rand/rand.c unit-test.h unit-test-types.h ../z-util.h \
+ ../h-basic.h ../z-rand.h
 ./z-textblock/textblock.o: z-textblock/textblock.c unit-test.h unit-test-types.h \
  ../z-util.h ../h-basic.h ../z-color.h ../z-textblock.h ../z-file.h
 ./z-util/util.o: z-util/util.c unit-test.h unit-test-types.h ../z-util.h \
